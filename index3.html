@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index2.css">
+        <title>Place Name Store</title>
+
+</head>
+<body>
+
+    <div class="card2-title">
+        <h1>المخازن</h1>
+    </div>
+
+    <div class="card2-top1">
+
+        <div class="input1">
+            <input type="number" name=""id="pricepro" placeholder="السعر" oninput="sum1()">
+            <input type="text" name="" id="barcodepro" placeholder="الباركود">
+            <input type="text" name="" id="products" placeholder="المنتج">
+            <input type="text" name="" id="namee" placeholder="المورد">
+        </div>
+
+        <div class="input1">
+            <input type="text" name="" id="alsafe" placeholder="الصافي" style="display: none;">
+            <input type="number" name="" id="cancelpro" placeholder="الملغي">
+            <input type="number" name="" id="avaliablepro" placeholder="المتوفر" readonly >
+            <input type="number" name="" id="basicpro" placeholder="الاساسي" >
+        </div>
+
+        <div class="input1">
+        <select class="select" id="selectt">
+            <option disabled selected value="">الحالة</option>
+            <option value="متوفر">متوفر</option>
+            <option value="غير متوفر">غير متوفر</option>
+        </select>
+        <input type="text" name="" id="salespro" placeholder="البيع">
+        <input type="text" name="" id="profetpro" placeholder="الربح">
+    </div>
+
+    <div class="btn">
+        <button id="add2">Add Product</button>
+    </div>
+    </div>
+
+    <div class="card1-return">
+        <button onclick="location.href = 'index2.html' "><span><<</span></button>
+    </div>
+
+    <div class="card2-table">
+        <table>
+            <thead>
+                <th>#</th>
+                <th>المورد</th>
+                <th>المنتج</th>
+                <th>الباركود</th>
+                <th>السعر</th>
+                <th>الاساسي</th>
+                <th>المتوفر</th>
+                <th>الملغي</th>
+                <th>الصافي</th>
+                <th>الحالة</th>
+                <th>البيع</th>
+                <th>الربح</th>
+                <th>de</th>
+                <th>up</th>
+            </thead>
+
+            <tbody id="tb2">
+                <!-- <tr>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>de</td>
+                    <td>up</td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+    
+    
+</body>
+<script src="index3.js"></script>
+</html>

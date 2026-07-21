@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <title>Place Name Store</title>
+</head>
+<body>
+
+    <div class="card1-title">
+            <h1>المبيعات</h1>
+    </div>
+
+    <div class="card1-top">
+
+        <div class="card1">
+              <label for="phoneclent">رقم الجوال</label>
+            <input type="number" name="" id="phoneclent" placeholder="05........">
+
+            <label for="cityclent">المحافظه</label>
+             <select name="" id="cityclent">
+                <option  disabled selected value="">المحافظة</option>
+                <option value="غزة">غزة</option>
+                <option value="الجنوب">الجنوب</option>
+            </select>
+
+            <label for="statusorder">حالة الطلب</label>
+                 <select name="" id="statusorder">
+                <option class="waad"  disabled selected value="">حالة الطلب</option>
+                <option value="تم التوصيل">تم التوصيل</option>
+                <option value="قيد التنفيذ">قيد التنفيذ</option>
+                <option value="ملغي">ملغي</option>
+            </select>
+        </div>
+
+        <div class="card1">
+            <label for="nameclent">اسم العميل</label>
+            <input type="text" name="" id="nameclent" placeholder="العميل">
+
+            <label for="countitem">الكمية</label>
+            <input type="number" name="" id="countitem" placeholder="الكمية">
+
+            <label for="totalorder">المبلغ الاجمالي</label>
+            <input type="number" name="" id="totalorder" placeholder="التوصيل">
+
+
+            <label for="noteorder">الملاحظات</label>
+            <input type="text" name="" id="noteorder" placeholder="اكتب هنا">
+        </div>
+        
+        <div class="card1">
+            <label for="dateorder">التاريخ</label>
+            <input type="date" name="" id="dateorder">
+
+            <label for="typeitem">الصنف</label>
+            <input type="text" name="" id="typeitem" placeholder="نوع الصنف">
+
+            <label for="pricedelevary">سعر التوصيل</label>
+            <input type="number" name="" id="pricedelevary" placeholder="0.00">
+
+            <label for="paymentorder">طريقة الدفع</label>
+            <select name="" id="paymentorder">
+                <option  disabled selected value="">الدفع</option>
+                <option value="كاش">كاش</option>
+                <option value="فيزا">فيزا</option>
+                <option value="نص نص">نص نص</option>
+            </select>
+        </div>
+    
+    </div>
+
+    <div class="card1-add">
+        <button id="add">Add Product</button>
+    </div>
+
+    <div class="card1-table">
+        <table>
+            <thead>
+                <th>التاريخ</th>
+                <th>العميل</th>
+                <th>الجوال</th>
+                <th>الصنف</th>
+                <th>الكمية</th>
+                <th>المحافظة</th>
+                <th>التوصيل</th>
+                <th>الاجمالي</th>
+                <th> الطلب</th>
+                <th>الدفع</th>
+                <th>الملاحظات</th>
+                <th>de</th>
+                <th>up</th>
+            </thead>
+
+            <tbody id="tbody">
+                <!-- <tr>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                    <td>zz</td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card1-return">
+        <button onclick="location.href = 'index3.html' "><span>>></span></button>
+    </div>
+
+</body>
+<script src="jqery.js"></script>
+<script src="index2.js"></script>
+</html>

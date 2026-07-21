@@ -1,0 +1,181 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    background-color: #d1d0d0;
+    background: url(./pexels-atelierbyvineeth-35045844.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+.card1-title
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.card1-title h1
+{
+    font-family: 'Courier New', Courier, monospace;
+    color: #f5e6d3;
+    background: rgba(0, 0, 0, 0.35);
+    padding: 10px 60px;
+    border-radius: 15px;
+    width: fit-content;
+    backdrop-filter: blur(7px);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+.card1-top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 250px  0 250px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 10px black;
+    background: rgba(210, 180, 140, 0.75);
+    backdrop-filter: blur(6px);
+    border:  1px solid rgba(255, 255, 255, 0.2);
+}
+.card1-top .card1{
+    padding: 20px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    
+}
+.card1-top .card1 select{
+    padding: 7px 20px;
+    border-radius: 5px;
+    text-align: end;
+    border: 1px solid gray;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.card1-top .card1 select option{
+    font-size: 17px;
+    color: black;
+
+}
+.card1-top .card1 label{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.card1-top .card1  input{
+    padding: 7px 20px;
+    border-radius: 5px;
+    text-align: end;
+    border: 1px solid gray;
+}
+.card1-top .card1  input::placeholder{
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    font-size: 17px;
+    text-align: center;
+}
+.card1-add
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.card1-add button
+{
+    padding: 8px 200px;
+    background: #7a523d;
+    color: white;
+    border: 2px solid white;
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 17px;
+    letter-spacing: 2px;
+    text-transform: capitalize;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.card1-add button:hover
+{
+    font-size: 19px;
+}
+
+
+/* table card 1 */
+.card1-table
+{
+    width: 100%;
+}
+table
+{
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: rgba(255, 248, 240, 0.85);
+    backdrop-filter: blur(6px);
+    border-radius: 8px;
+    overflow-x: scroll;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+th
+{
+    background: rgba(92, 61, 46, 0.9);
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+td
+{
+    padding: 10px;
+    text-align: center;
+    color: #2c2c2c;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    font-weight: 600;
+}
+tr
+{
+    border-bottom:  1px solid rgba(0, 0, 0, 0.8);
+}
+
+/* card1-return */
+.card1-return
+{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+.card1-return button
+{
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.card1-return button:hover
+{
+    width: 45px;
+    height: 45px;
+}
+.card1-return button span
+{
+    font-size: 18px;
+    font-weight: 900;
+}
+#delete , #update
+{
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
